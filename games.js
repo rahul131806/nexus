@@ -2,6 +2,7 @@ const gamesData = [
   {
     id: 1,
     title: "Grand Theft Auto V",
+    downloadUrl: "https://filecr.com/pc-games/grand-theft-auto-gta-5-free-download-0041/?id=674186500000",
     genre: "Open World, Action, Adventure",
     size: "105 GB",
     originalPrice: "$29.99",
@@ -17,6 +18,7 @@ const gamesData = [
   {
     id: 2,
     title: "Red Dead Redemption 2",
+    downloadUrl: "https://filecr.com/pc-games/red-dead-redemption-2-free-download-0013/?id=798673300000",
     genre: "Open World, Action, Adventure",
     size: "120 GB",
     originalPrice: "$59.99",
@@ -32,6 +34,7 @@ const gamesData = [
   {
     id: 3,
     title: "Cyberpunk 2077",
+    downloadUrl: "https://filecr.com/pc-games/cyberpunk-2077-pc-download-0001/?id=695120330000",
     genre: "Open World, RPG, Action",
     size: "70 GB",
     originalPrice: "$59.99",
@@ -47,6 +50,7 @@ const gamesData = [
   {
     id: 4,
     title: "Elden Ring",
+    downloadUrl: "https://filecr.com/pc-games/elden-ring-free-download-0012/?id=364822070000",
     genre: "Action RPG, Fantasy, Soulslike",
     size: "60 GB",
     originalPrice: "$59.99",
@@ -62,6 +66,7 @@ const gamesData = [
   {
     id: 5,
     title: "Hogwarts Legacy",
+    downloadUrl: "https://filecr.com/pc-games/hogwarts-legacy-download-free-0024/?id=580497820000",
     genre: "Action RPG, Fantasy, Adventure",
     size: "85 GB",
     originalPrice: "$59.99",
@@ -77,6 +82,7 @@ const gamesData = [
   {
     id: 6,
     title: "God of War",
+    downloadUrl: "https://filecr.com/pc-games/god-of-war-for-pc/?id=813041820000",
     genre: "Action, Adventure, Mythology",
     size: "70 GB",
     originalPrice: "$49.99",
@@ -92,6 +98,7 @@ const gamesData = [
   {
     id: 7,
     title: "God of War Ragnarök",
+    downloadUrl: "https://filecr.com/pc-games/god-of-war-ragnarok/?id=353035100000",
     genre: "Action, Adventure, Mythology",
     size: "190 GB",
     originalPrice: "$59.99",
@@ -107,6 +114,7 @@ const gamesData = [
   {
     id: 8,
     title: "Marvel's Spider-Man Remastered",
+    downloadUrl: "https://filecr.com/pc-games/marvels-spider-man-remastered-free-download/?id=082696910000",
     genre: "Action, Open World, Superhero",
     size: "75 GB",
     originalPrice: "$59.99",
@@ -122,6 +130,7 @@ const gamesData = [
   {
     id: 9,
     title: "Marvel's Spider-Man 2",
+    downloadUrl: "https://filecr.com/pc-games/marvels-spider-man-2-free-download/?id=032088100000",
     genre: "Action, Open World, Superhero",
     size: "140 GB",
     originalPrice: "$59.99",
@@ -137,6 +146,7 @@ const gamesData = [
   {
     id: 10,
     title: "Ghost of Tsushima Director's Cut",
+    downloadUrl: "https://filecr.com/pc-games/ghost-of-tsushima-directors-cut-free-download-0022/?id=908645070000",
     genre: "Action, Adventure, Open World",
     size: "75 GB",
     originalPrice: "$59.99",
@@ -152,6 +162,7 @@ const gamesData = [
   {
     id: 11,
     title: "Assassin's Creed Valhalla",
+    downloadUrl: "https://filecr.com/pc-games/assassins-creed-valhalla-free-download-0022/?id=025637530000",
     genre: "Action RPG, Open World, Adventure",
     size: "160 GB",
     originalPrice: "$59.99",
@@ -167,6 +178,7 @@ const gamesData = [
   {
     id: 12,
     title: "Assassin's Creed Shadows",
+    downloadUrl: "https://filecr.com/pc-games/assassins-creed-shadows-free-download-0027/?id=525337190000",
     genre: "Action RPG, Stealth, Open World",
     size: "100 GB",
     originalPrice: "$69.99",
@@ -182,6 +194,7 @@ const gamesData = [
   {
     id: 13,
     title: "The Witcher 3: Wild Hunt",
+    downloadUrl: "https://filecr.com/pc-games/the-witcher-3-wild-hunt-free-download-for-pc-0051/?id=197652380000",
     genre: "Action RPG, Fantasy, Open World",
     size: "50 GB",
     originalPrice: "$39.99",
@@ -197,6 +210,7 @@ const gamesData = [
   {
     id: 14,
     title: "Horizon Forbidden West",
+    downloadUrl: "https://filecr.com/pc-games/horizon-forbidden-west-complete-edition/?id=075319500000",
     genre: "Action RPG, Adventure, Open World",
     size: "150 GB",
     originalPrice: "$59.99",
@@ -212,6 +226,7 @@ const gamesData = [
   {
     id: 15,
     title: "Days Gone",
+    downloadUrl: "https://filecr.com/pc-games/days-gone/?id=750618970000",
     genre: "Action, Survival, Open World",
     size: "70 GB",
     originalPrice: "$39.99",
@@ -227,6 +242,7 @@ const gamesData = [
   {
     id: 16,
     title: "Call of Duty: Modern Warfare III",
+    downloadUrl: "https://filecr.com/pc-games/call-of-duty-modern-warfare-iii-free-download-0009/?id=143792030000",
     genre: "FPS, Military, Multiplayer",
     size: "150 GB",
     originalPrice: "$69.99",
@@ -242,6 +258,7 @@ const gamesData = [
   {
     id: 17,
     title: "Call of Duty: Black Ops 6",
+    downloadUrl: "https://filecr.com/pc-games/call-of-duty-black-ops-6-free-download-for-pc-0009/?id=428082940000",
     genre: "FPS, Action, Multiplayer",
     size: "120 GB",
     originalPrice: "$69.99",
@@ -257,6 +274,7 @@ const gamesData = [
   {
     id: 18,
     title: "Call of Duty: Black Ops 7",
+    downloadUrl: "https://filecr.com/pc-games/call-of-duty-black-ops-7-free-download-for-pc-0028/?id=529672560000",
     genre: "FPS, Military, Multiplayer",
     size: "120 GB",
     originalPrice: "$69.99",
@@ -272,6 +290,7 @@ const gamesData = [
   {
     id: 19,
     title: "Battlefield 2042",
+    downloadUrl: "https://filecr.com/pc-games/battlefield-3-free-download-0020/?id=051563570000",
     genre: "FPS, Military, Multiplayer",
     size: "100 GB",
     originalPrice: "$59.99",
@@ -287,6 +306,7 @@ const gamesData = [
   {
     id: 20,
     title: "Battlefield 6",
+    downloadUrl: "https://filecr.com/pc-games/battlefield-6-free-download-for-pc-0026/?id=103354980000",
     genre: "FPS, Military, Multiplayer",
     size: "80 GB",
     originalPrice: "$69.99",
@@ -302,6 +322,7 @@ const gamesData = [
   {
     id: 21,
     title: "Ready or Not",
+    downloadUrl: "https://filecr.com/pc-games/ready-or-not-free-download/",
     genre: "Tactical FPS, Simulation, Action",
     size: "60 GB",
     originalPrice: "$49.99",
@@ -317,6 +338,7 @@ const gamesData = [
   {
     id: 22,
     title: "Escape from Tarkov",
+    downloadUrl: "https://filecr.com/pc-games/escape-from-yandere-free-download-for-pc/",
     genre: "Tactical FPS, Survival, Extraction",
     size: "40 GB",
     originalPrice: "$49.99",
@@ -332,6 +354,7 @@ const gamesData = [
   {
     id: 23,
     title: "Bodycam",
+    downloadUrl: "https://filecr.com/pc-games/bodycam-free-download/",
     genre: "Tactical FPS, Multiplayer, Simulation",
     size: "50 GB",
     originalPrice: "$39.99",
@@ -347,6 +370,7 @@ const gamesData = [
   {
     id: 24,
     title: "Insurgency: Sandstorm",
+    downloadUrl: "https://filecr.com/pc-games/insurgency-sandstorm-free-download/",
     genre: "Tactical FPS, Military, Multiplayer",
     size: "40 GB",
     originalPrice: "$29.99",
@@ -362,6 +386,7 @@ const gamesData = [
   {
     id: 25,
     title: "Squad",
+    downloadUrl: "https://filecr.com/pc-games/assault-squad-2-men-of-war-origins-2/",
     genre: "Military FPS, Tactical, Multiplayer",
     size: "80 GB",
     originalPrice: "$49.99",
@@ -377,6 +402,7 @@ const gamesData = [
   {
     id: 26,
     title: "Hunt: Showdown 1896",
+    downloadUrl: "https://filecr.com/pc-games/ranch-simulator-free-download/",
     genre: "Extraction FPS, Horror, Multiplayer",
     size: "75 GB",
     originalPrice: "$29.99",
@@ -392,6 +418,7 @@ const gamesData = [
   {
     id: 27,
     title: "Hell Let Loose",
+    downloadUrl: "https://filecr.com/pc-games/hell-let-loose-vietnam-free-download-for-pc-0004/?id=637594530000",
     genre: "WWII FPS, Military, Multiplayer",
     size: "60 GB",
     originalPrice: "$49.99",
@@ -407,6 +434,7 @@ const gamesData = [
   {
     id: 28,
     title: "DOOM Eternal",
+    downloadUrl: "https://filecr.com/pc-games/doom-eternal-free-download-for-windows-0022/?id=757424026000",
     genre: "FPS, Action, Sci-Fi",
     size: "80 GB",
     originalPrice: "$39.99",
@@ -422,6 +450,7 @@ const gamesData = [
   {
     id: 29,
     title: "Titanfall 2",
+    downloadUrl: "https://filecr.com/pc-games/titanfall-2-free-download-for-pc-0001/?id=195748250000",
     genre: "FPS, Sci-Fi, Action",
     size: "45 GB",
     originalPrice: "$29.99",
@@ -437,6 +466,7 @@ const gamesData = [
   {
     id: 30,
     title: "Metro Exodus",
+    downloadUrl: "https://filecr.com/pc-games/metro-exodus-free-download/",
     genre: "FPS, Survival, Horror",
     size: "80 GB",
     originalPrice: "$29.99",
@@ -452,6 +482,7 @@ const gamesData = [
   {
     id: 31,
     title: "Forza Horizon 5",
+    downloadUrl: "https://filecr.com/pc-games/forza-horizon-5-download-pc/",
     genre: "Racing, Open World, Simulation",
     size: "110 GB",
     originalPrice: "$59.99",
@@ -467,6 +498,7 @@ const gamesData = [
   {
     id: 32,
     title: "Forza Motorsport",
+    downloadUrl: "https://filecr.com/pc-games/forza-motorsport-free-download-for-windows/",
     genre: "Racing, Simulation, Motorsport",
     size: "130 GB",
     originalPrice: "$69.99",
@@ -482,6 +514,7 @@ const gamesData = [
   {
     id: 33,
     title: "Need for Speed Unbound",
+    downloadUrl: "https://filecr.com/pc-games/need-for-speed-unbound-free-download/",
     genre: "Street Racing, Action, Open World",
     size: "50 GB",
     originalPrice: "$69.99",
@@ -497,6 +530,7 @@ const gamesData = [
   {
     id: 34,
     title: "Need for Speed Heat",
+    downloadUrl: "https://filecr.com/pc-games/need-for-speed-heat-free-download-0005/?id=107984350000",
     genre: "Street Racing, Open World, Action",
     size: "50 GB",
     originalPrice: "$29.99",
@@ -512,6 +546,7 @@ const gamesData = [
   {
     id: 35,
     title: "The Crew Motorfest",
+    downloadUrl: "https://filecr.com/pc-games/the-crew-free-download-for-windows/",
     genre: "Racing, Open World, Multiplayer",
     size: "40 GB",
     originalPrice: "$69.99",
@@ -527,6 +562,7 @@ const gamesData = [
   {
     id: 36,
     title: "Assetto Corsa Competizione",
+    downloadUrl: "https://filecr.com/pc-games/assetto-corsa-competizione-free-download/",
     genre: "Racing, Simulation, Motorsport",
     size: "50 GB",
     originalPrice: "$39.99",
@@ -542,6 +578,7 @@ const gamesData = [
   {
     id: 37,
     title: "F1 25",
+    downloadUrl: "https://filecr.com/pc-games/f1-25-free-download-for-pc-0011/?id=046237200000",
     genre: "Racing, Formula 1, Simulation",
     size: "100 GB",
     originalPrice: "$69.99",
@@ -557,6 +594,7 @@ const gamesData = [
   {
     id: 38,
     title: "BeamNG.drive",
+    downloadUrl: "https://filecr.com/pc-games/beamng-drive-free-download-pc/",
     genre: "Vehicle Simulation, Racing, Sandbox",
     size: "40 GB",
     originalPrice: "$24.99",
@@ -572,6 +610,7 @@ const gamesData = [
   {
     id: 39,
     title: "Euro Truck Simulator 2",
+    downloadUrl: "https://filecr.com/pc-games/euro-truck-simulator-2-free-download/",
     genre: "Driving Simulation, Open World",
     size: "25 GB",
     originalPrice: "$19.99",
@@ -587,6 +626,7 @@ const gamesData = [
   {
     id: 40,
     title: "American Truck Simulator",
+    downloadUrl: "https://filecr.com/pc-games/american-truck-simulator-free-download/",
     genre: "Driving Simulation, Open World",
     size: "25 GB",
     originalPrice: "$19.99",
@@ -602,6 +642,7 @@ const gamesData = [
   {
     id: 41,
     title: "Resident Evil 4 Remake",
+    downloadUrl: "https://filecr.com/pc-games/resident-evil-4-free-download-for-windows-0027/?id=060605040000",
     genre: "Survival Horror, Action, Adventure",
     size: "60 GB",
     originalPrice: "$59.99",
@@ -617,6 +658,7 @@ const gamesData = [
   {
     id: 42,
     title: "Resident Evil Village",
+    downloadUrl: "https://filecr.com/pc-games/resident-evil-village-0035/?id=949824666000",
     genre: "Survival Horror, Action, Adventure",
     size: "35 GB",
     originalPrice: "$39.99",
@@ -632,6 +674,7 @@ const gamesData = [
   {
     id: 43,
     title: "Silent Hill 2 Remake",
+    downloadUrl: "https://filecr.com/pc-games/silent-hill-2-free-download-0007/?id=322161260000",
     genre: "Psychological Horror, Survival, Adventure",
     size: "50 GB",
     originalPrice: "$69.99",
@@ -647,6 +690,7 @@ const gamesData = [
   {
     id: 44,
     title: "The Last of Us Part I",
+    downloadUrl: "https://filecr.com/pc-games/the-last-of-us-part-ii-remastered-free-download-0017/?id=037952102400",
     genre: "Action, Survival, Adventure",
     size: "100 GB",
     originalPrice: "$59.99",
@@ -662,6 +706,7 @@ const gamesData = [
   {
     id: 45,
     title: "Dying Light 2 Stay Human",
+    downloadUrl: "https://filecr.com/pc-games/dying-light-2-stay-human-free-download/",
     genre: "Action RPG, Survival, Open World",
     size: "60 GB",
     originalPrice: "$49.99",
@@ -677,6 +722,7 @@ const gamesData = [
   {
     id: 46,
     title: "Dead Space Remake",
+    downloadUrl: "https://filecr.com/pc-games/dead-space-2-free-download-0023/?id=462587920000",
     genre: "Sci-Fi Horror, Survival, Action",
     size: "50 GB",
     originalPrice: "$59.99",
@@ -692,6 +738,7 @@ const gamesData = [
   {
     id: 47,
     title: "The Outlast Trials",
+    downloadUrl: "https://filecr.com/pc-games/the-outlast-trials-download-free/",
     genre: "Psychological Horror, Survival, Co-op",
     size: "40 GB",
     originalPrice: "$39.99",
@@ -707,6 +754,7 @@ const gamesData = [
   {
     id: 48,
     title: "Phasmophobia",
+    downloadUrl: "https://filecr.com/pc-games/phasmophobia-free-download-for-pc/",
     genre: "Horror, Investigation, Co-op",
     size: "21 GB",
     originalPrice: "$19.99",
@@ -722,6 +770,7 @@ const gamesData = [
   {
     id: 49,
     title: "Sons of the Forest",
+    downloadUrl: "https://filecr.com/pc-games/sons-of-the-forest-free-download/",
     genre: "Survival, Horror, Open World",
     size: "20 GB",
     originalPrice: "$29.99",
@@ -737,6 +786,7 @@ const gamesData = [
   {
     id: 50,
     title: "The Forest",
+    downloadUrl: "https://filecr.com/pc-games/the-forest-free-download-for-windows/",
     genre: "Survival, Horror, Open World",
     size: "5 GB",
     originalPrice: "$19.99",
@@ -752,6 +802,7 @@ const gamesData = [
   {
     id: 51,
     title: "Dead by Daylight",
+    downloadUrl: "https://filecr.com/pc-games/dead-by-daylight/",
     genre: "Horror, Multiplayer, Survival",
     size: "50 GB",
     originalPrice: "$19.99",
@@ -767,6 +818,7 @@ const gamesData = [
   {
     id: 52,
     title: "ARK: Survival Ascended",
+    downloadUrl: "https://filecr.com/pc-games/ark-survival-ascended-free-download-for-pc/",
     genre: "Survival, Adventure, Multiplayer",
     size: "120 GB",
     originalPrice: "$44.99",
@@ -782,6 +834,7 @@ const gamesData = [
   {
     id: 53,
     title: "The Sims 4",
+    downloadUrl: "https://filecr.com/pc-games/the-sims-4-free-download-0002/?id=252332646000",
     genre: "Life Simulation, Casual, Sandbox",
     size: "26 GB",
     originalPrice: "$0.00",
@@ -797,6 +850,7 @@ const gamesData = [
   {
     id: 54,
     title: "Microsoft Flight Simulator 2024",
+    downloadUrl: "https://filecr.com/pc-games/microsoft-flight-simulator-2024/",
     genre: "Flight Simulation, Aviation, Adventure",
     size: "50 GB",
     originalPrice: "$69.99",
@@ -812,6 +866,7 @@ const gamesData = [
   {
     id: 55,
     title: "Cities: Skylines II",
+    downloadUrl: "https://filecr.com/pc-games/cities-skylines-ii-free-download/",
     genre: "City Builder, Strategy, Simulation",
     size: "60 GB",
     originalPrice: "$49.99",
@@ -827,6 +882,7 @@ const gamesData = [
   {
     id: 56,
     title: "Planet Zoo",
+    downloadUrl: "https://filecr.com/search/?q=Planet%20Zoo",
     genre: "Simulation, Management, Strategy",
     size: "16 GB",
     originalPrice: "$44.99",
@@ -842,6 +898,7 @@ const gamesData = [
   {
     id: 57,
     title: "Crusader Kings III",
+    downloadUrl: "https://filecr.com/pc-games/crusader-kings-iii-free-download/",
     genre: "Grand Strategy, RPG, Simulation",
     size: "10 GB",
     originalPrice: "$49.99",
@@ -857,6 +914,7 @@ const gamesData = [
   {
     id: 58,
     title: "Civilization VII",
+    downloadUrl: "https://filecr.com/pc-games/sid-meiers-civilization-vii-free-download-0012/?id=596886100000",
     genre: "Turn-Based Strategy, Historical, Simulation",
     size: "20 GB",
     originalPrice: "$69.99",
@@ -872,6 +930,7 @@ const gamesData = [
   {
     id: 59,
     title: "Baldur's Gate 3",
+    downloadUrl: "https://filecr.com/pc-games/baldurs-gate-3-free-download/?id=004601400000",
     genre: "RPG, Fantasy, Turn-Based Strategy",
     size: "150 GB",
     originalPrice: "$59.99",
@@ -887,6 +946,7 @@ const gamesData = [
   {
     id: 60,
     title: "Black Myth: Wukong",
+    downloadUrl: "https://filecr.com/pc-games/download-black-myth-wukong/",
     genre: "Action RPG, Fantasy, Soulslike",
     size: "130 GB",
     originalPrice: "$59.99",
@@ -902,6 +962,7 @@ const gamesData = [
   {
     id: 61,
     title: "Monster Hunter Wilds",
+    downloadUrl: "https://filecr.com/pc-games/monster-hunter-wilds-free-download-for-pc-0040/?id=659534750000",
     genre: "Action RPG, Hunting, Adventure",
     size: "75 GB",
     originalPrice: "$69.99",
@@ -917,6 +978,7 @@ const gamesData = [
   {
     id: 62,
     title: "Palworld",
+    downloadUrl: "https://filecr.com/pc-games/free-download-palworld-game-pc/",
     genre: "Survival, Adventure, Creature Collection",
     size: "40 GB",
     originalPrice: "$29.99",
@@ -932,6 +994,7 @@ const gamesData = [
   {
     id: 63,
     title: "Rust",
+    downloadUrl: "https://filecr.com/pc-games/rust/",
     genre: "Survival, Multiplayer, Open World",
     size: "35 GB",
     originalPrice: "$39.99",
@@ -947,6 +1010,7 @@ const gamesData = [
   {
     id: 64,
     title: "Project Zomboid",
+    downloadUrl: "https://filecr.com/pc-games/project-zomboid-free-download/",
     genre: "Zombie Survival, RPG, Simulation",
     size: "8 GB",
     originalPrice: "$19.99",
@@ -962,6 +1026,7 @@ const gamesData = [
   {
     id: 65,
     title: "Mount & Blade II: Bannerlord",
+    downloadUrl: "https://filecr.com/pc-games/mount-and-blade-ii-bannerlord-free-download/",
     genre: "Action RPG, Strategy, Medieval",
     size: "60 GB",
     originalPrice: "$49.99",

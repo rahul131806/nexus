@@ -51,7 +51,7 @@ app.get("/", (req, res) => {
   res.render("index", {
     games: gamesData,
     ogadsScriptUrl: process.env.OGADS_SCRIPT_URL || "",
-    ogadsDirectUrl: process.env.OGADS_DIRECT_URL || ""
+    ogadsDirectUrl: process.env.OGADS_DIRECT_URL || "https://apptrck.org/cl/i/4owq51"
   });
 });
 
