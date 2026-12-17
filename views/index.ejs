@@ -27,6 +27,34 @@
     .hero-glow {
       box-shadow: 0 20px 50px -15px rgba(16, 185, 129, 0.18), 0 0 0 1px rgba(148, 163, 184, 0.12);
     }
+
+    /* NexusUnlocked visual refresh inspired by PlayForge's premium dark gaming UI.
+       Keeps the existing Nexus gamepad mark and all page/game functionality. */
+    :root { color-scheme: dark; }
+    body { background:#080a0f; color:#e9edf6; }
+    nav { background:rgba(9,11,16,.96)!important; border-color:#252a35!important; }
+    .hero-glow { box-shadow:0 24px 70px -20px rgba(163,137,255,.22),0 0 0 1px rgba(148,163,184,.13); }
+    .game-card { transition:transform .22s ease,filter .22s ease; }
+    .game-card:hover { transform:translateY(-5px);filter:brightness(1.06);box-shadow:0 16px 38px -12px rgba(125,211,252,.18); }
+    .filter-btn.active { background:linear-gradient(100deg,#b59aff,#7ce6d3)!important;color:#080a0f!important;border-color:transparent!important; }
+    .nexus-gradient-button, #heroOpenBtn, #stepDownload button, #stepOffer button, #stepUnlock button, #stepUnlocked a {
+      background:linear-gradient(100deg,#b69aff 0%,#83e6d6 100%)!important;color:#0a0c12!important;border:0!important;
+      box-shadow:0 10px 28px rgba(148,128,255,.18); }
+    .nexus-gradient-button:hover, #heroOpenBtn:hover, #stepDownload button:hover, #stepOffer button:hover, #stepUnlock button:hover, #stepUnlocked a:hover { filter:brightness(1.06);transform:translateY(-1px); }
+    .text-emerald-300,.text-emerald-400,.text-emerald-500 { color:#b69aff!important; }
+    .bg-emerald-500 { background:linear-gradient(100deg,#b69aff,#83e6d6)!important;color:#090b12!important; }
+    .hover\:bg-emerald-400:hover,.hover\:bg-emerald-600:hover { background:#83e6d6!important;color:#090b12!important; }
+    .border-emerald-500\/30,.border-emerald-500\/40 { border-color:rgba(182,154,255,.32)!important; }
+    .bg-emerald-500\/10,.bg-emerald-500\/15 { background:rgba(182,154,255,.10)!important; }
+    .shadow-emerald-500\/20,.shadow-emerald-500\/25 { box-shadow:0 10px 30px rgba(182,154,255,.15)!important; }
+    .text-amber-400 { color:#83e6d6!important; }
+    .bg-amber-500 { background:linear-gradient(100deg,#b69aff,#83e6d6)!important;color:#090b12!important; }
+    .border-amber-500\/30 { border-color:rgba(131,230,214,.35)!important; }
+    #aplusView .bg-slate-900, #aplusView .bg-slate-950 { background-color:#11141c!important; }
+    #aplusView .border-slate-800 { border-color:#272c38!important; }
+    #aplusView .rounded-2xl { border-radius:18px; }
+    #stepOffer,#stepUnlock,#stepUnlocked { border-radius:16px; }
+    @media(max-width:640px){ nav .max-w-7xl{padding-top:10px;padding-bottom:10px;} }
   </style>
 
   <% if (ogadsScriptUrl) { %>
@@ -38,7 +66,7 @@
   <!-- Top Navigation Bar With Search & Icon Links Side-by-Side -->
   <nav class="border-b border-slate-800/90 bg-slate-900/95 sticky top-0 z-40 backdrop-blur-md">
     <div class="max-w-7xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
-      <button onclick="showCatalogView()" class="flex items-center space-x-2.5 text-left shrink-0">
+      <button onclick="showCatalogView();" aria-label="NexusUnlocked home" title="Go to homepage" class="flex items-center space-x-2.5 text-left shrink-0 cursor-pointer">
         <div class="w-9 h-9 rounded-lg bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center">
           <i class="fa-solid fa-gamepad text-emerald-400 text-lg"></i>
         </div>
@@ -283,9 +311,22 @@
       </div>
 
       <div id="stepVerifying" class="hidden py-6">
-        <i class="fa-solid fa-shield-halved fa-bounce text-emerald-500 text-4xl mb-3"></i>
-        <h4 class="text-xl font-bold text-white">Verifying Session & Anti-Bot Protection...</h4>
-        <p class="text-sm text-slate-400 mt-1">Preparing verification step...</p>
+        <i class="fa-solid fa-shield-halved text-emerald-500 text-4xl mb-3"></i>
+        <h4 class="text-xl font-bold text-white">Human Verification</h4>
+        <p class="text-sm text-slate-300 mt-2 mb-4">Demo challenge: select every game-controller tile below.</p>
+        <div id="humanTiles" class="grid grid-cols-3 gap-2 max-w-xs mx-auto mb-4">
+          <button type="button" onclick="toggleHumanTile(this,false)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🎮</button>
+          <button type="button" onclick="toggleHumanTile(this,true)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🚗</button>
+          <button type="button" onclick="toggleHumanTile(this,false)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🎮</button>
+          <button type="button" onclick="toggleHumanTile(this,true)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🎧</button>
+          <button type="button" onclick="toggleHumanTile(this,false)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🎮</button>
+          <button type="button" onclick="toggleHumanTile(this,true)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🏎️</button>
+          <button type="button" onclick="toggleHumanTile(this,true)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🕹️</button>
+          <button type="button" onclick="toggleHumanTile(this,false)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">🎮</button>
+          <button type="button" onclick="toggleHumanTile(this,true)" class="human-tile rounded-xl bg-slate-800 border border-slate-700 p-5 text-2xl">⚽</button>
+        </div>
+        <p id="humanChallengeMsg" class="text-xs text-slate-400 mb-3">Select all 4 controller tiles, then verify.</p>
+        <button onclick="checkHumanChallenge()" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-8 py-3 rounded-xl">VERIFY HUMAN</button>
       </div>
 
       <div id="stepOffer" class="hidden py-4">
@@ -293,13 +334,13 @@
           <i class="fa-solid fa-lock"></i>
           <span>Human Verification Required</span>
         </div>
-        <h4 class="text-2xl font-bold text-white mb-2">Complete Two Offers to Verify & Get Game</h4>
+        <h4 class="text-2xl font-bold text-white mb-2">Complete 2 Offers to Unlock Your Download</h4>
         <p class="text-sm text-slate-300 max-w-lg mx-auto mb-6">
-          Please complete <strong>2 offers</strong> to verify human access and unlock your destination link.
+          Complete <strong>2 eligible offers</strong> to continue to your selected game download. This demo flow is for testing the site interface.
         </p>
         <button onclick="triggerOGAdsLocker()" class="w-full sm:w-auto bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-base px-8 py-4 rounded-xl shadow-lg shadow-amber-500/20 transition inline-flex items-center justify-center space-x-2">
-          <i class="fa-solid fa-user-check"></i>
-          <span>COMPLETE TWO OFFERS TO VERIFY & GET GAME</span>
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>VERIFY & CONTINUE</span>
         </button>
       </div>
 
@@ -307,11 +348,14 @@
         <div class="inline-flex items-center gap-2 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 px-3 py-1 rounded-full text-xs font-bold mb-3">
           <i class="fa-solid fa-circle-check"></i><span>Demo offer confirmation</span>
         </div>
-        <h4 class="text-2xl font-bold text-white mb-2">Offers completed?</h4>
-        <p class="text-sm text-slate-300 max-w-lg mx-auto mb-5">For this website demo, tap below after returning from the offer page to simulate the provider confirmation.</p>
-        <button onclick="demoConfirmOffers()" class="w-full sm:w-auto bg-slate-100 hover:bg-white text-slate-950 font-extrabold text-base px-8 py-4 rounded-xl transition">
-          I COMPLETED 2 OFFERS — UNLOCK DOWNLOAD
-        </button>
+        <h4 class="text-2xl font-bold text-white mb-2">Confirm Offer Completion</h4>
+        <p class="text-sm text-slate-300 max-w-lg mx-auto mb-5">After returning from the offer page, mark both offers complete in this testing demo. Real offer completion requires provider postback.</p>
+        <div class="flex flex-col sm:flex-row justify-center gap-3 mb-4">
+          <button id="demoOffer1" onclick="markDemoOffer(1)" class="bg-slate-800 border border-slate-600 text-white font-bold px-6 py-3 rounded-xl">Offer 1: Mark Complete</button>
+          <button id="demoOffer2" onclick="markDemoOffer(2)" class="bg-slate-800 border border-slate-600 text-white font-bold px-6 py-3 rounded-xl">Offer 2: Mark Complete</button>
+        </div>
+        <p id="offerStatus" class="text-sm text-amber-300 mb-4">0 of 2 demo offers completed</p>
+        <button id="demoUnlockBtn" onclick="demoConfirmOffers()" disabled class="opacity-40 cursor-not-allowed bg-emerald-500 text-slate-950 font-extrabold text-base px-8 py-4 rounded-xl transition">UNLOCK GAME DOWNLOAD</button>
       </div>
 
       <div id="stepUnlocked" class="hidden py-5">
@@ -344,6 +388,9 @@
     const gamesData = <%- JSON.stringify(games) %>;
     const ogadsDirectUrl = <%- JSON.stringify(ogadsDirectUrl) %>;
     let selectedGameForDownload = null;
+    let humanSelected = new Set();
+    const humanCorrectTiles = new Set([0, 2, 4, 7]);
+    const demoOffersDone = new Set();
 
     const featuredGames = gamesData.slice(0, 5);
     let heroIndex = 0;
@@ -542,11 +589,26 @@
     function startVerification() {
       document.getElementById("stepDownload").classList.add("hidden");
       document.getElementById("stepVerifying").classList.remove("hidden");
+      humanSelected.clear();
+      document.querySelectorAll(".human-tile").forEach(tile => tile.classList.remove("ring-2", "ring-emerald-400", "bg-emerald-500/20"));
+    }
 
-      setTimeout(() => {
-        document.getElementById("stepVerifying").classList.add("hidden");
-        document.getElementById("stepOffer").classList.remove("hidden");
-      }, 2000);
+    function toggleHumanTile(button, isWrongTile) {
+      const index = Array.from(document.querySelectorAll(".human-tile")).indexOf(button);
+      if (humanSelected.has(index)) humanSelected.delete(index); else humanSelected.add(index);
+      button.classList.toggle("ring-2", humanSelected.has(index));
+      button.classList.toggle("ring-emerald-400", humanSelected.has(index));
+      button.classList.toggle("bg-emerald-500/20", humanSelected.has(index));
+    }
+
+    function checkHumanChallenge() {
+      const correct = humanSelected.size === humanCorrectTiles.size && [...humanSelected].every(i => humanCorrectTiles.has(i));
+      const msg = document.getElementById("humanChallengeMsg");
+      if (!correct) { msg.textContent = "Not quite. Select only all controller tiles and try again."; msg.classList.add("text-red-400"); return; }
+      msg.textContent = "Demo human check passed. Continue to offer verification.";
+      msg.classList.remove("text-red-400");
+      document.getElementById("stepVerifying").classList.add("hidden");
+      document.getElementById("stepOffer").classList.remove("hidden");
     }
 
     function triggerOGAdsLocker() {
@@ -556,9 +618,25 @@
       window.open(target, "_blank", "noopener,noreferrer");
       document.getElementById("stepOffer").classList.add("hidden");
       document.getElementById("stepUnlock").classList.remove("hidden");
+      demoOffersDone.clear();
+      document.getElementById("offerStatus").textContent = "0 of 2 demo offers completed";
+      document.getElementById("demoUnlockBtn").disabled = true;
+      document.getElementById("demoUnlockBtn").classList.add("opacity-40", "cursor-not-allowed");
+    }
+
+    function markDemoOffer(number) {
+      demoOffersDone.add(number);
+      document.getElementById(`demoOffer${number}`).textContent = `Offer ${number}: Completed ✓`;
+      document.getElementById(`demoOffer${number}`).classList.add("border-emerald-500", "text-emerald-400");
+      document.getElementById("offerStatus").textContent = `${demoOffersDone.size} of 2 demo offers completed`;
+      if (demoOffersDone.size === 2) {
+        document.getElementById("demoUnlockBtn").disabled = false;
+        document.getElementById("demoUnlockBtn").classList.remove("opacity-40", "cursor-not-allowed");
+      }
     }
 
     function demoConfirmOffers() {
+      if (demoOffersDone.size < 2) { alert("Complete both demo offers first."); return; }
       if (!selectedGameForDownload || !selectedGameForDownload.downloadUrl) {
         alert("This game download link is not configured yet.");
         return;
